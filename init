@@ -1,0 +1,14 @@
+#!/bin/sh
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -t devtmpfs none /dev
+
+clear
+echo "=============================================="
+echo " Willkommen bei meddlOS!                      "
+echo " Das eigene Linux-System startet erfolgreich. "
+echo "=============================================="
+echo ""
+
+# Startet die interaktive Befehlszeile
+exec /bin/sh

@@ -1,0 +1,7 @@
+src/linux-7.0.12/
+src/busybox-1.38.0/
+boot/
+dev/
+proc/
+sys/
+*.iso
